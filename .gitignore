@@ -2,7 +2,6 @@
 node_modules/
 
 # Environment variables
-.env
 
 # Logs
 logs/
@@ -20,7 +19,6 @@ build/
 Thumbs.db
 
 # IDE/editor settings
-.vscode/
 .idea/
 *.suo
 *.ntvs*
@@ -30,3 +28,4 @@ Thumbs.db
 # Optional: npm package-lock
 package-lock.json
 yarn.lock
+config.bat
